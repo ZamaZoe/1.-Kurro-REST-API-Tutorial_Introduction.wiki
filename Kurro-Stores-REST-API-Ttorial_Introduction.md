@@ -1,5 +1,4 @@
-# Introduction 
-
+# Introduction
 Welcome to Kurro Stores REST API with Flask and Python Tutorial.
 
 This tutorial teaches developers with intermediate skills how to quickly and efficiently build professional REST (Representational State Transfer) APIs with **Flask**, **Docker**, **Flask-Smorest**, and **Flask-SQLAlchemy**. 
