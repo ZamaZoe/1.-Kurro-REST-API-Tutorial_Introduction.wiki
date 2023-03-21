@@ -2,7 +2,7 @@
 This tutorial will guide you in creating simple, intermediate, and advanced REST APIs including authentication, deployments, databases, and much more; It follows an incrementally and sequential structure; yet independent, allowing you to start with any section you like.
 
 ## Here's the tutorial outline:
-### 1. [Tutorial Introduction ](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/wiki/Kurro-Stores-REST-API-Ttorial_Introduction)
+### 1. [Tutorial Introduction ](https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/wiki)
 ### 2. [Python Tutorial - with CheetSheets](https://ladivinefreelancewriters.wordpress.com/python-programming-tutorial/)
 ### 3. [Basic REST API](https://github.com/ZamaZoe/Kurro-Stores-REST-API-Tutorial-Beginner/wiki/Basic-API-Tutorial)
 ### 4. [Introduction to Docker](https://github.com/ZamaZoe/Kurro-Stores-REST-API-Tutorial-Beginner/wiki/Introduction-to-Docker)
