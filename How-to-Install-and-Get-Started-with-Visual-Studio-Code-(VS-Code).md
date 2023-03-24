@@ -49,7 +49,7 @@ Here, you will make your first python program; to create a program in Python, yo
 5. The folder will open as the project’s root directory.
 6.  If you get a warning stating, "****Do you trust the authors****," Please select yes. 
 
-# Results: 
+## Results: 
 In the screenshot shown below, you can see the project as the root directory; also, the folder’s name is the same as the project’s. Now, you are ready to write your first python program.
 
 </p align="center">
@@ -63,7 +63,7 @@ Here, we will start by creating a text file within the IDE
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Creating%20a%20Text%20File%20-1.png">
 </p>
 
-2. Write the file’s name as shown in the screenshot below; you can name it "**My_program.txt.**"
+2. Write the file’s name as shown in the screenshot below; you can name it "**My_program.txt**."
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/New%20file%201.1.png">
@@ -74,14 +74,32 @@ Here, we will start by creating a text file within the IDE
 * The grounds for using dot txt is to help you understand crucial concepts about Python. Also, for your file name, you must use underscores between spaces. 
 
 ## Step4:  Writing your first Python program:
-1. To write a python program. Press enter, and write “print(3+4),” as shown below. Please save the file; otherwise, this will not execute the program. This program will output the sum of 3+4.
+1. To write a python program. Press enter, and write "print(3+4)," as shown below. Please save the file; otherwise, this will not execute the program. This program will output the sum of 3+4.
 
 ```python
 Print(3+4)
 ```
 
-2. To save the file, go to the menu bar. Select the file tab, and click on the option "**save**"; alternatively, type “CTRL+S” from your keyboard.
-3. To execute this program to get results, go to the menu bar and select "Terminal," then select "New Terminal."  That will open the command line that interact with your computer. See the screenshot below:
+2. To save the file, go to the menu bar. Select the file tab, and click on the option, "**Save**;" alternatively, type "**CTRL+S**" from your keyboard.
+3. To execute this program to get results, go to the menu bar and select "**Terminal**," then select "**New Terminal**."  That will open the command line that interact with your computer. See the screenshot below:
+
+</p align="center">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/New%20Terminal1.1.png">
+</p>
+
+3. For Windows users, to execute or run the program in the command line, run this command: "python My_program", and for Mac users, run this command: "python3 My_program.txt"
+
+</p align="center">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/writing%20a%20program1.3.1.png">
+</p>
+
+## Results: 
+
+This screenshot, shows the output of 7. The key to the above steps, aimed to help you get started with Visual Studio Code, and also to make you understand that a Python program is nothing more than a text file. You write and execute it using the Python command. 
+
+</p align="center">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/writing%20a%20program1.1.2.png">
+</p>
 
 
 
