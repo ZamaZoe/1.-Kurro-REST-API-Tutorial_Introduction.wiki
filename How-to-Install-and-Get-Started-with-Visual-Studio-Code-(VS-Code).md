@@ -9,7 +9,7 @@ Before you install the IDE, you must first install Python; if you have not alrea
 2.  Select the file with the version related to your operating system, as shown on the screenshot below: 
 
 <p align="center">
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Screenshot%202023-03-24%20112306.png">
+<img width="1000" src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Screenshot%202023-03-24%20112306.png">
 </p>
 
 
