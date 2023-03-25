@@ -52,6 +52,11 @@ This section will end with another introduction to Python from a computer scienc
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Python%20-%20Getting%20started%206.png">
 </p>
 
+
+
+
+***
+
 # The Steps to Create and Run A Python program
 
 
