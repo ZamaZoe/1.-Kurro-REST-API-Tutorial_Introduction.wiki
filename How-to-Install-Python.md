@@ -10,21 +10,21 @@ This section will end with another introduction to Python from a computer scienc
 
 
 </p align="center">
-<img  src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Getting%20started%201.png" width="824"  height="424">
+<img  src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Getting%20started%201.png" width="724"  height="424">
 </p>
  
 3. For this tutorial, please download Python 3.10.10 version as shown in the screenshot below:
 
 * For Windows Download
 </p align="center">
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Python%20-%20Getting%20started%202.png" width="824"  height="424">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Python%20-%20Getting%20started%202.png" width="724"  height="424">
 </p>
 
 
 * For macOS Download
 
 </p align="center">
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Python%20-%20Getting%20started%202-%20MacOs.png" width="824"  height="424">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Python%20-%20Getting%20started%202-%20MacOs.png" width="724"  height="424">
 </p>
 
 
@@ -32,7 +32,7 @@ This section will end with another introduction to Python from a computer scienc
 
 
 </p align="center">
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Python%20-%20Getting%20started%204.png" width="824"  height="424">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Python%20-%20Getting%20started%204.png" width="724"  height="424">
 </p>
 
 
@@ -40,7 +40,7 @@ This section will end with another introduction to Python from a computer scienc
 
 
 </p align="center">
-<img  src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Python%20-%20Getting%20started%205.png"width="824"  height="424">
+<img  src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Python%20-%20Getting%20started%205.png"width="724"  height="424">
 </p>
 
 
@@ -49,7 +49,7 @@ This section will end with another introduction to Python from a computer scienc
 
 
 </p align="center">
-<img  src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Python%20-%20Getting%20started%206.png" width="824"  height="424">
+<img  src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Python%20-%20Getting%20started%206.png" width="724"  height="424">
 </p>
 
 
