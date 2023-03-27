@@ -1,21 +1,18 @@
 # Introduction
-Here, you will get started with the Python setup; the setup is suitable for any personal computer; all you have to do is follow the instruction in the "How-to- Guide." We will begin this section by installing Python on Windows, Mac, and Linux PC.
+Here, you will get started with the Python setup; the setup is suitable for any personal computer; we will begin this section by installing Python on Windows, Mac, and Linux PC.
 
-This section will end with another introduction to Python from a computer science perspective; you will learn essential concepts and secrets about a programming language such as Python. Below are the steps to install Python.
-
+This section will conclude with an overview of Python from a computer science perspective, showcasing its wide range of capabilities. Here are the steps to install Python:
 
 # The Steps to Install Python Program with Pip Package
 1. To download the latest version of Python, click on this link [Download Python](https://www.python.org/downloads/)
-2. Select the file with the version related to your operating system, as shown in the screenshot below:
-
+2. Select the file with the version related to your operating system, as shown in the screenshot.
 
 </p align="center">
 <img  src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Getting%20started%201.png" width="900"  height="424">
 </p>
  
 
-
-3. For this tutorial, please download Python 3.10.10 version, as shown in the screenshot below:
+3. For this tutorial, please download Python 3.10.10 version, as shown in the screenshot:
 * For Windows Download
 
 
@@ -34,7 +31,7 @@ This section will end with another introduction to Python from a computer scienc
 
 4. To install Python
 * Double-click the file you downloaded.
-* Then, in the installation window, tick the bottom box (****add python.exe to PATH****) as shown in the screenshot below.
+* Then, in the installation window, tick the bottom box (****add python.exe to PATH****) as shown in the screenshot.
 * Select **Install Now** to Install Python.
 
 
@@ -43,7 +40,7 @@ This section will end with another introduction to Python from a computer scienc
 </p>
 
 
-5. The installation status will appear in the following window; please wait for it to finish, as it may take a little time.
+5. The installation status will appear in the following window; please wait for it to finish, as it may take a while.
 
 
 </p align="center">
@@ -52,8 +49,7 @@ This section will end with another introduction to Python from a computer scienc
 
 
 
-6.  When the installation is complete, another window will appear, stating the setup was a success. See the screenshot below:
-
+6. When the installation is complete, another window will appear, saying the setup was successful. 
 
 
 </p align="center">
@@ -68,11 +64,11 @@ This section will end with another introduction to Python from a computer scienc
 ## Step1: Create an empty project folder
 1. Go to your file system on Windows Explorer or Mac Finder.
 2. From here, create an empty folder. You may name the folder - **First_Python_Program**.
-3. In this folder, you will store all your project files.
+3. In this folder, you will store your project files.
 
 ## Step2: Getting started with Visual Studio Code
 1. Open the Visual Studio Code.
-2. From the File menu, select the tab named - **Open Folder**. See the screenshot below: 
+2. From the File menu, select the tab named - **Open Folder**. See the following screenshot.
 
 
 </p align="center">
@@ -83,11 +79,11 @@ This section will end with another introduction to Python from a computer scienc
 3. Browse to the empty folder created in step 1 (**First_Python_Program**).
 4. Select or double-click the folder; you could create a new folder in this tab if you did not follow step 1.
 5. The folder will open as the root directory for this project.
-6. If you get a warning stating -  **Do you trust the authors**, please select yes.
+6. Should you get a warning stating - **Do you trust the authors**, please press yes to continue with the setup.
 
  
-## Results: 
-* In the screenshot below, you can see the project as the root directory; also, the folder’s name is the same as the project’s.
+##  Results:  
+* As shown in the screenshot, the project is the root directory.
 * Now, you are ready to write your first python program.
 
 
@@ -97,9 +93,9 @@ This section will end with another introduction to Python from a computer scienc
  
 
 
-## Step3: The Steps to Create a Text File
-Here, we will start by creating a text file within the IDE
-1. Go to your folder. Select the first tab named - **New File**, as shown in the screenshot below:
+##Step3: The Steps to Create a Text File
+Here, we will start by creating a text file within the IDE.
+1. Go to your folder. Select the first tab named - **New File,** as shown in the screenshot:
 
 
 </p align="center">
@@ -107,7 +103,7 @@ Here, we will start by creating a text file within the IDE
 </p>
 
 
-2. Write the file’s name as shown in the screenshot below; you can name it **My_program.txt**.
+2. Write the file’s name as shown in the following screenshot; you can name it **My_program.txt**.
 
 
 </p align="center">
@@ -116,22 +112,26 @@ Here, we will start by creating a text file within the IDE
 
 
 
-**Note:**
-*  The actual extension for the python program is ".py," which is not the requirement for this program. 
-* The grounds for using dot txt is to help you understand crucial concepts about Python. Also, for your filename, you must use underscores between spaces. 
+### Note:
+* Dot py (.py) is the actual extension for python programs, but it’s not a requirement for our program. 
+* The grounds for using dot txt (.txt) is to help you understand crucial concepts about Python. For your filename, you must use underscores between spaces. 
 
 
-## Step4:  Writing your first Python program
-1. To write a python program. Press enter, and write "print(3+4)," as shown below. Please save the file; otherwise, this will not execute the program. This program will output the sum of 3+4.
+##  Step4: Writing your first Python program
+1. To write a python program:
+* Click on the file - **My_program.py**.
+* Write your first line of code, as shown in the following screen; this program will output the sum of 3+4.
 
 
 ```python
 Print(3+4)
 ```
-
-
-2. To save the file, go to the menu bar. Select the file tab, and click on the option, "**Save**;" alternatively, type "**CTRL+S**" from your keyboard.
-3. To execute this program to get results, go to the menu bar and select "**Terminal**," then select "**New Terminal**."  That will open the command line that interact with your computer. See the screenshot below:
+2. To save the file, navigate to the menu bar: 
+* Select the file tab, and click the **Save** option.
+* You may also enter **CTRL+S** from your keyboard.
+3. To execute this program to get results:
+ * Navigate to the menu bar and select the tab named **Terminal**.
+ * Then, select **New Terminal**, which will open the command line that interacts with your computer. See the following screenshot:
 
 
 </p align="center">
@@ -139,7 +139,9 @@ Print(3+4)
 </p>
 
 
-3. For Windows users, to execute or run the program in the command line, run this command: "python My_program", and for Mac users, run this command: "python3 My_program.txt"
+4. Execute or run the program on the command line: 
+* For Windows users, run this command: python3 My_program.txt.
+* For Mac users, run this command: python3 My_program.txt.
 
 
 </p align="center">
@@ -147,11 +149,10 @@ Print(3+4)
 </p>
 
 
-
 ## Results: 
-This screenshot, shows the output of 7. The key to the above steps, aimed to help you get started with Visual Studio Code, and also to make you understand that a Python program is nothing more than a text file. You write and execute it using the Python command. 
-
-
+* The key to the above steps aims to help you start with the Visual Studio Code (VS Code) IDE.
+* Also help you understand a Python program is more similar to a text file. You write and execute it using the Python command.
+* This screenshot shows the output of 7. 
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/writing%20a%20program1.1.2.png" width="900"  height="424">
@@ -162,9 +163,9 @@ This screenshot, shows the output of 7. The key to the above steps, aimed to hel
 
 
 # The Steps to Create and Run A Python program, Pt2
-Again, The key to the above steps in Pt1, aimed to help you get started with Visual Studio Code, and also to make you understand that a Python program is nothing more than a text file. You write and execute it using the Python command. 
+Again, the key to the above steps in Pt1 aims to help you start with the Visual Studio Code (VS Code) IDE. You write and execute the code using the Python command.
 
-Now, this part of the tutorial will show you an excellent way to execute Python programs by using a "Run button." Currently, there is no run button here because we need to install a python extension. Below are the steps to create and run the python program more efficiently. 
+This tutorial will show you an excellent way to execute Python programs using the Run button. This IDE is missing a run button; hence, we must install the python extension. Below are the steps to create and run the python program more efficiently.
 
 ## Step1: Getting Started with installing Python Extensions
 1. Start by clicking on the left side of the primary sidebar. 
