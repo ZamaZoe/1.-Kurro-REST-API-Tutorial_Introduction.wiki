@@ -1,21 +1,24 @@
 # Introduction
-Here, you will get started with Python setup. The setup is suitable for any personal computer you might have. All you have to do is follow the instruction in the "How-to- Guide." We will begin this section by installing Python on a Windows, Mac, and Linux PC.
+Here, you will get started with the Python setup; the setup is suitable for any personal computer; all you have to do is follow the instruction in the "How-to- Guide." We will begin this section by installing Python on Windows, Mac, and Linux PC.
 
-This section will end with another introduction to Python from a computer science perspective. You will learn essential concepts and secrets about a programming language such as Python. Below are the steps to install Python.
+This section will end with another introduction to Python from a computer science perspective; you will learn essential concepts and secrets about a programming language such as Python. Below are the steps to install Python.
 
 
 # The Steps to Install Python Program with Pip Package
 1. To download the latest version of Python, click on this link [Download Python](https://www.python.org/downloads/)
-2. Select the file with the version related to your operating system, as shown on the screenshot below, for this tutorial, please download Python 3.10.10 version. 
+2. elect the file with the version related to your operating system, as shown in the screenshot below; for this tutorial, please download Python 3.10.10 version.
 
 
 </p align="center">
 <img  src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Getting%20started%201.png" width="900"  height="424">
 </p>
  
-3. For this tutorial, please download Python 3.10.10 version as shown in the screenshot below:
 
+
+3. For this tutorial, please download Python 3.10.10 version, as shown in the screenshot below:
 * For Windows Download
+
+
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Python%20-%20Getting%20started%202.png" width="900"  height="424">
 </p>
@@ -23,12 +26,16 @@ This section will end with another introduction to Python from a computer scienc
 
 * For macOS Download
 
+
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Python%20-%20Getting%20started%202-%20MacOs.png" width="900"  height="424" >
 </p>
 
 
-4. Double-click on the downloaded file, then in the installation window, tick the bottom box (****add python.exe to PATH****) as shown in the screenshot below, and select **Installation window** to Install Python.
+4. To install Python
+* Double-click the file you downloaded.
+* Then, in the installation window, tick the bottom box (****add python.exe to PATH****) as shown in the screenshot below.
+* Select **Install Now** to Install Python.
 
 
 </p align="center">
@@ -36,7 +43,7 @@ This section will end with another introduction to Python from a computer scienc
 </p>
 
 
-4. The status of the installation will appear in the following window as shown in the screenshot below; please wait for it, as it may take a little time.
+5. The installation status will appear in the following window. Please wait for it, as it may take a little time.
 
 
 </p align="center">
@@ -45,13 +52,13 @@ This section will end with another introduction to Python from a computer scienc
 
 
 
-5.  The final step will show another window confirming the setup has been a success, now you are to create and run a python program.
+6. The last step will show another window confirming **Setup was successful**. Now you are to create and run a python program.
+
 
 
 </p align="center">
 <img  src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Python%20-%20Getting%20started%206.png" width="900"  height="424">
 </p>
-
 
 
 
@@ -77,7 +84,9 @@ This section will end with another introduction to Python from a computer scienc
 6.  If you get a warning stating, "****Do you trust the authors****," Please select yes. 
 
 ## Results: 
-In the screenshot shown below, you can see the project as the root directory; also, the folder’s name is the same as the project’s. Now, you are ready to write your first python program.
+* In the screenshot shown below, you can see the project as the root directory; also, the folder’s name is the same as the project’s.
+* Now, you are ready to write your first python program.
+
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Getting%20Started%20VS%20Code%20-2.1.png" width="900"  height="424">
@@ -158,6 +167,7 @@ Now, this part of the tutorial will show you an excellent way to execute Python 
 1. Start by clicking on the left side of the primary sidebar. 
 2. Select the four-block icon. Here, you will search for the extension suitable for executing python commands. See the screenshot below:
 
+
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Python%20pt2%20-%20Getting%20started%202.png"  width="900"  height="424">
 </p>
@@ -170,6 +180,7 @@ Now, this part of the tutorial will show you an excellent way to execute Python 
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Python%20pt2%20-%20Getting%20started%203.1.png" width="900"  height="424">
 </p>
 
+
 2. Then press "**Install**" if not already installed, It will take a couple of seconds to finish the installation. 
 
 
@@ -181,6 +192,7 @@ Now, this part of the tutorial will show you an excellent way to execute Python 
 ## Step3: To Activate the ""Run button":
 1. To activate the “Run button,” Return to the file explorer icon to access your file "My_program.txt". 
 2.  Right-click on the file name and select the "Rename" option. Rename your file to "My_program.py."
+
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Python%20pt2%20-%20Getting%20started%204.1.png" width="900"  height="424">
@@ -211,6 +223,7 @@ Now, this part of the tutorial will show you an excellent way to execute Python 
 
 3. Select Python Interpreter, 
 
+
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Python%20pt2%20-%20Getting%20started%207.1.png"  width="900"  height="324">
 </p>
@@ -221,12 +234,15 @@ Now, this part of the tutorial will show you an excellent way to execute Python 
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Python%20pt2%20-%20Getting%20started%208.1.png"  width="900"  height="224">
 </p>
 
+
 5. Now, the bottom right corner of the IDE displays the current selected interpreter.
 * If you want to change it, click on the version shown, and this will take you to point (4) of step4.
+
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Python%20pt2%20-%20Getting%20started%2011.1.png"  width="900"  height="524">
 </p>
+
 
 ## Results
 * Now, you are ready to run the python program. 
@@ -236,6 +252,7 @@ Now, this part of the tutorial will show you an excellent way to execute Python 
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Python%20pt2%20-%20Getting%20started%2010.1.png"  width="900"  height="524">
 </p>
+
 
 # Conclusion
 As you have seen, there are two ways to run Python programs.
