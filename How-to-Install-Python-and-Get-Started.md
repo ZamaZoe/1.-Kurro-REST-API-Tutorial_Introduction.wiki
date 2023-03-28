@@ -158,7 +158,7 @@ Here, we will start by creating a text file within the IDE.
 
 
 ## Results: 
-* The key to the above steps aims to help you start with the Visual Studio Code (VS Code) IDE.
+* The key to the above steps aims to help you start with the **Visual Studio Code** (VS Code) IDE.
 * Also help you understand a Python program is more similar to a text file. You write and execute it using the Python command.
 * This screenshot shows the output of 7. 
 
@@ -170,8 +170,8 @@ Here, we will start by creating a text file within the IDE.
 ***
 
 
-# The Steps to Create and Run A Python program, Pt2
-Again, the key to the above steps in Pt1 aims to help you start with the Visual Studio Code (VS Code) IDE. You write and execute the code using the Python command.
+# The Steps to Create and Run A Python program, Pt2.
+Again, the key to the above steps in Pt1 aims to help you start with the **Visual Studio Code** (**VS Code**) IDE. You write and execute the code using the Python command.
 
 This tutorial will show you an excellent way to execute Python programs using the Run button. This IDE is missing a run button; hence, we must install the python extension. Below are the steps to create and run the python program more efficiently.
 
@@ -187,7 +187,7 @@ This tutorial will show you an excellent way to execute Python programs using th
 
 ## Step2: To search for the Python extensions
 1. Navigate to the search window, and type Python. 
-2. Select the first extension, "Python IntelliSense (Pylance), Linting…."
+2. Select the first extension, "**Python IntelliSense (Pylance), Linting**…."
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Python%20pt2%20-%20Getting%20started%203.1.png" width="900"  height="424">
