@@ -1,7 +1,5 @@
 # Introduction
-Here, you will get started with the Python setup; the setup is suitable for any personal computer; we will begin this section by installing Python on Windows, Mac, and Linux PC.
-
-This section will conclude with an overview of Python from a computer science perspective, showcasing its wide range of capabilities. Here are the steps to install Python:
+Here, you will get started with the Python setup; the setup is suitable for any personal computer; we will begin this section by installing Python on Windows, Mac, and Linux PC; and we will conclude with an overview of Python from a computer science perspective, showcasing its wide range of capabilities. Here are the steps to install Python:
 
 # The Steps to Install Python Program with Pip Package
 1. To download the latest version of Python, click on this link [Download Python](https://www.python.org/downloads/)
@@ -13,7 +11,7 @@ This section will conclude with an overview of Python from a computer science pe
  
 
 3. For this tutorial, please download Python 3.10.10 version, as shown in the screenshot:
-* For Windows Download
+* ****For Windows Download****
 
 
 </p align="center">
@@ -21,7 +19,7 @@ This section will conclude with an overview of Python from a computer science pe
 </p>
 
 
-* For macOS Download
+* **For macOS Download**
 
 
 </p align="center">
@@ -93,7 +91,7 @@ This section will conclude with an overview of Python from a computer science pe
  
 
 
-##Step3: The Steps to Create a Text File
+## Step3: The Steps to Create a Text File
 Here, we will start by creating a text file within the IDE.
 1. Go to your folder. Select the first tab named - **New File,** as shown in the screenshot:
 
@@ -114,7 +112,8 @@ Here, we will start by creating a text file within the IDE.
 
 ### Note:
 * Dot py (.py) is the actual extension for python programs, but it’s not a requirement for our program. 
-* The grounds for using dot txt (.txt) is to help you understand crucial concepts about Python. For your filename, you must use underscores between spaces. 
+* The grounds for using dot txt (.txt) is to help you understand crucial concepts about Python.
+* For your filename, you must use underscores between spaces. 
 
 
 ##  Step4: Writing your first Python program
@@ -123,12 +122,21 @@ Here, we will start by creating a text file within the IDE.
 * Write your first line of code, as shown in the following screen; this program will output the sum of 3+4.
 
 
-```python
-Print(3+4)
-```
+</p align="center">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Python%20pt2%20-%20Getting%20started%2013.1.png"  width="900"  height="324">
+</p>
+
+
+
 2. To save the file, navigate to the menu bar: 
 * Select the file tab, and click the **Save** option.
 * You may also enter **CTRL+S** from your keyboard.
+
+
+</p align="center">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Python%20pt2%20-%20Getting%20started%2012.1.png" width="900"  height="424">
+
+
 3. To execute this program to get results:
  * Navigate to the menu bar and select the tab named **Terminal**.
  * Then, select **New Terminal**, which will open the command line that interacts with your computer. See the following screenshot:
@@ -140,8 +148,8 @@ Print(3+4)
 
 
 4. Execute or run the program on the command line: 
-* For Windows users, run this command: python3 My_program.txt.
-* For Mac users, run this command: python3 My_program.txt.
+* For Windows users, run this command: **python My_program.txt**.
+* For Mac users, run this command: **python3 My_program.txt**.
 
 
 </p align="center">
@@ -169,7 +177,7 @@ This tutorial will show you an excellent way to execute Python programs using th
 
 ## Step1: Getting Started with installing Python Extensions
 1. Start by clicking on the left side of the primary sidebar. 
-2. Select the four-block icon. Here, you will search for the extension suitable for executing python commands. See the screenshot below:
+2. Select the four-block icon. Here, you will search for the extension suitable for executing python commands. See the following screenshot:
 
 
 </p align="center">
@@ -177,15 +185,16 @@ This tutorial will show you an excellent way to execute Python programs using th
 </p>
 
 
-## Step2: To search for the Python extensions:
-1. Type Python in the search window, and select the first extension, "Python IntelliSense(Pylance), Linting…."
+## Step2: To search for the Python extensions
+1. Navigate to the search window, and type Python. 
+2. Select the first extension, "Python IntelliSense (Pylance), Linting…."
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Python%20pt2%20-%20Getting%20started%203.1.png" width="900"  height="424">
 </p>
 
 
-2. Then press "**Install**" if not already installed, It will take a couple of seconds to finish the installation. 
+3. Press "**Install**" if not already installed; see the following screenshot.
 
 
 </p align="center">
@@ -193,31 +202,34 @@ This tutorial will show you an excellent way to execute Python programs using th
 </p>
 
 
-## Step3: To Activate the ""Run button":
-1. To activate the “Run button,” Return to the file explorer icon to access your file "My_program.txt". 
-2.  Right-click on the file name and select the "Rename" option. Rename your file to "My_program.py."
+##  Step 3: To Activate the "**Run button**"
+1. To activate the "**Run button**," Return to the file explorer icon to access your file "**My_program.txt**." 
+2. Right-click on the file name and select the "**Rename**" option. 
+3. Rename your file to "****My_program.py****."
 
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Python%20pt2%20-%20Getting%20started%204.1.png" width="900"  height="424">
 </p>
 
+# Results: 
 
-3. Now, you can see the “python Run Button” in the top right corner of the IDE; see the screenshot below:
+The “python Run Button” will be visible at the top right corner of the IDE; see the following screenshot: 
 
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Python%20pt2%20-%20Getting%20started%205.1.png"  width="900"  height="424">
 </p>
 
+### Note: 
+* The run button will only appear when there is a **dot py** extension. 
+* Python programs must have a **dot py** extension. 
+* Python continually searches for the dot py extension before executing the program. 
 
-4. The run button will only appear when there is a **dot py** extension. 
-* Hence, all python programs must have a **dot py** extension. 
-* Python will continually search for the``` .py``` extension before executing the program. 
 
-## Step4: To Select a Python Interpreter:
-1. To select a Python Interpreter: Go to your menu bar.
-2. Select the "**View**" option followed by the "**Command Palette**" option. See the screenshot below:
+## Step 4: To Select a Python Interpreter
+1. To select a ****Python Interpreter****: Go to your menu bar.
+2. Select the "**View**" and then "**Command Palette**" tabs, as shown in the screenshot.
 
 
 </p align="center">
@@ -225,22 +237,23 @@ This tutorial will show you an excellent way to execute Python programs using th
 </p>
 
 
-3. Select Python Interpreter, 
+3. Select the “Python Interpreter” tab. 
 
 
 </p align="center">
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Python%20pt2%20-%20Getting%20started%207.1.png"  width="900"  height="324">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Python%20pt2%20-%20Getting%20started%207.1.png" ###  width="900"  height="324">
 </p>
 
-4. Select Python 3.10. See the screenshot below:
+
+4. Select Python 3.10, as shown in the following screenshot.  
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Python%20pt2%20-%20Getting%20started%208.1.png"  width="900"  height="224">
 </p>
 
 
-5. Now, the bottom right corner of the IDE displays the current selected interpreter.
-* If you want to change it, click on the version shown, and this will take you to point (4) of step4.
+5. The bottom right corner of the IDE displays the selected interpreter.
+* If you want to change it, click on the version shown to take you to point (4) of step 4.
 
 
 </p align="center">
@@ -250,7 +263,8 @@ This tutorial will show you an excellent way to execute Python programs using th
 
 ## Results
 * Now, you are ready to run the python program. 
-* So, click the Run button to execute the program, the ouput will be displayed on the Python command line. See the screenshot below:
+* To execute this program, click on the "Run button."
+* It will display the output on the Python command line, as shown in the following screenshot.
 
 
 </p align="center">
@@ -259,9 +273,9 @@ This tutorial will show you an excellent way to execute Python programs using th
 
 
 # Conclusion
-As you have seen, there are two ways to run Python programs.
-* Either use the Python command we did with py -3 and then mention the file’s name. Or you use the easier way, which is by using the Run button.
-* To use the Run button, you need to name your files with dot py at the end, and that’s the best practice.
-* IDE extensions also will work better if you have your file names with dot py. 
+As you have seen, you can apply two different ways when running Python programs.
+* Either use the Python command we did with py -3 and then mention the file's name. Or you use the easier way by applying the Run button.
+* Name your files with dot py at the end to use the Run button.
+* IDE extensions will work better if you have your file names with dot py.  
 
-### If you wish to further your Python skills, follow this link: [The Python Tutorial](https://github.com/ZamaZoe/Python-Tutorial-Beginner-to-Advance) 
+### Should you wish to further your Python skills, follow this link: [The Python Tutorial](https://github.com/ZamaZoe/Python-Tutorial-Beginner-to-Advance)   
