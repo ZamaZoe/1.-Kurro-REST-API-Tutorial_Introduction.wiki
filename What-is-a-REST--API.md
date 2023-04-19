@@ -1,4 +1,20 @@
-Before we dive into this tutorial, let us get an understanding of what is a REST, Flask, Flask-Smorest API
+# Introduction
+Before we dive into this tutorial, let us get an understanding of what is a REST API, API with Flask and Flask-Smorest API. 
+
+# What is an API?
+API stands for "Application Programming Interface." It is a set of protocols, routines, and tools for building software programs. APIs allow different software applications to communicate with each other and exchange data reliably.
+
+
+</p align="center">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/What%20is%20an%20API.png">
+</p>
+
+
+
+
+
+
+
 
 What is REST API A REST (Representational State Transfer) API (Application Programming Interface) is a type of web API that uses HTTP requests to perform data operations and exchange data between client and server. It is a set of rules and principles for building web services that allow communication between different systems over the internet. REST APIs are designed to be simple and efficient, making use of HTTP methods like GET, POST, PUT, and DELETE to interact with resources (data entities) represented by URIs (Uniform Resource Identifiers).
 
