@@ -2,13 +2,42 @@
 Before we dive into this tutorial, let us get an understanding of what is a REST API, API with Flask and Flask-Smorest API. 
 
 # What is an API?
-API stands for "Application Programming Interface." It is a set of protocols, routines, and tools for building software programs. APIs allow different software applications to communicate with each other and exchange data reliably.
+API stands for "Application Programming Interface." It is a set of protocols, routines, and tools for building software programs. APIs allow different software applications to communicate with each other and exchange data reliably, see an example in the followning infographic. 
 
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/What%20is%20an%20API.png">
 </p>
 
+
+</p align="center"> 
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/What%20is%20an%20API%20-%20Application%20A%20Functionality1.2.png">
+</p>
+
+
+The interface to an application is the code that another application can interact with; any part of an application that can be “called” or “executed” from another application is part of that application’s API.
+
+### Example: 
+The following functions show an implemented simple Python library that can save data to a database.
+
+```python
+def save_to_db(what_to_save):
+    pass
+
+
+def get_from_db(query):
+    pass
+````
+
+This "**library**" has an API: the `save_to_db` and `get_from_db `functions. These are the functions that the library makes available to other programs (or parts of programs), which those other programs should use to save and get data from a database.
+
+By exposing these functions through its API, the library makes it easy for other programs to use its functionality without writing their database access code. That helps to reduce code duplication and makes it easier to build more complex applications by leveraging the functionality provided by the library, see also the demonstration in the following inforgrafic. 
+
+</p align="center">
+<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/What%20is%20an%20API%20-%20Application%20A%20Functionality1.1.png">
+</p>
+
+### The key to an API is that it has to be publicly callable, and it allows the client (whoever calls it) to interact with the program that offers the API.
 
 
 
