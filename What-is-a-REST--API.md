@@ -100,7 +100,7 @@ To interact with the **Kurro Flask Stores REST API**, users can send HTTP reques
 
 # Conclusion
 1. There is no fundamental difference between a REST API designed for standard web services and one designed for cloud services. The principles of REST remain consistent, irrespective of the hosting location. It is crucial to consider specific factors and best practices when developing a REST API for cloud services.
-2. The diagrams in this article are solely for illustration purposes and do not aim to depict the REST API for cloud services.
+2. The diagrams in this article are solely for illustration and do not aim to depict the REST API for cloud services.
 
 ### That brings us to the end of this topic. To access an outline for the REST API, we will build  in this tutorial; please follow this link:
 [REST API Tutorial Outline](https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/wiki/Tutorial_Outline)
