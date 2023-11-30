@@ -11,7 +11,7 @@ Before venturing into this tutorial, let us expand on understanding an [API](htt
 
 **APIs** define the methods, functions, and data structures for interacting with a specific software component or service. They offer an easier way for developers to use another software system without worrying about the technical intricacies.
 
-## Example: 
+### Example: 
 Let's assume you have a mobile app that needs to access data from a server. In this scenario, the API acts as a middleman between the app (the client) and the server, allowing them to exchange data and information.
 
 Once again, APIs are a bridge for software applications to communicate and share data with other systems or services. They are essential in software development and fundamental to creating efficient and feature-rich applications.
@@ -92,7 +92,7 @@ Overall, a Flask REST API allows you to expose your application's functionality 
 ## What is a Flask Stores REST API?
 **Flask Stores REST API** is a web application programming interface (**API**) built using Flask. This popular Python web framework allows users to interact with a database of stores using RESTful principles.
 
-With a Flask Stores REST API, the data store might be a **database**, **file system**, or any other type of persistent data storage. The API provides a set of endpoints (URLs) that map to specific resources in the data store, and clients can use **HTTP methods**such as **GET**, **POST**, **PUT**, and **DELETE** to interact with these endpoints and perform various **CRUD** (**Create**, **Read**,** Update**, **Delete**) operations.
+With a Flask Stores REST API, the data store might be a **database**, **file system**, or any other type of persistent data storage. The API provides a set of endpoints (URLs) that map to specific resources in the data store, and clients can use **HTTP methods**such as **GET**, **POST**, **PUT**, and **DELETE** to interact with these endpoints and perform various **CRUD** (**Create**, **Read**,**Update**, **Delete**) operations.
 
 For example, [Kurro Flask Stores REST API](https://github.com/ZamaZoe/curro-stores-API-Reference/wiki/Kurro-Stores-API-Reference.v1) is a store-related website that allows customers to add **`stores`** and **`items`**. The API provides endpoints for retrieving store and item information, adding items to a shopping cart, and checking out, among other operations. Other applications could also use the API to perform inventory management or order-tracking tasks.
 
