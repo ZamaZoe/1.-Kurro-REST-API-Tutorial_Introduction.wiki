@@ -74,7 +74,7 @@ A [client](https://github.com/ZamaZoe/2.-Kurro-REST-API-Tutorial_Basic-REST-API/
 In a REST API, a **client** is a software application that makes requests to a server for resources or services over the HTTP protocol. The client can be a **web browser**, a **mobile application**, a **desktop application**, or any other software that can send and receive HTTP requests.
 
 
-# The main characteristics or constraints of a REST API are:
+## The main characteristics or constraints of a REST API are:
 1. **Client-Server Architecture:** The architecture comprises independent client and server components. The client handles the user interface and experience, while the server processes requests, manages resources, and handles business logic. This separation allows for better scalability and flexibility.
 2. **Stateless:** The server doesn't retain any information about previous client requests; it treats each request as brand new. The server also requires specific information from the client to personalize the response.
 3. **Uniform interface:** The interface between the client and server should be consistent, with resources identified by URIs and represented in a standardized format, such as **JSON** or **XML**.
