@@ -27,3 +27,5 @@ Before you begin this tutorial, you must meet the following minimum requirements
 * Optimize REST API performance by utilizing task queues and background workers.
 
 # Conclusion
+* At the end of each section, the tutorial provides a complete code and a short video for that specific exercise.
+* To access the complete outline for this tutorial, please follow this link:[Tutorial Outline](https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/wiki/B.-Tutorial_Outline)
