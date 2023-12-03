@@ -1,27 +1,27 @@
 # Introduction
-Welcome to Kurro Stores REST API with Flask and Python Tutorial.
+Join us in learning how to build the **Kurro Stores REST API** with **Flask** and **Python**.
 
-This tutorial teaches developers with intermediate skills how to quickly and efficiently build professional REST (Representational State Transfer) APIs with **Flask**, **Docker**, **Flask-Smorest**, and **Flask-SQLAlchemy**. 
+This tutorial caters to intermediate software developers and will guide them in building professional REST APIs. We will use **Flask**, **Docker**, and Flask's widely used extensions, like **Flask-Smorest**, **Flask-JWT-Extended**, and **Flask-SQLAlchemy**, to create complete and reliable REST APIs ready for deployment.
 
-## Prerequisite
-### Before you begin this tutorial, you must meet the following minimum requirements:
-* Python or any basic programming experience in any programming language. 
-* Absolute beginners may wish to take the beginner python tutorial provided in this site [Python Tutorial - with CheetSheets](https://ladivinefreelancewriters.wordpress.com/python-programming-tutorial/), then transition to this tutorial afterward.
-* This tutorial uses completely free software packages; you are not required to purchase any subscriptions for paying customers.  
+The tutorial will also guide you in creating REST APIs at varying complexity levels—simple, intermediate, and advanced—including authentication, deployments, databases, and more. Additionally, we will cover essential technologies like **Git** and database migrations using **Alembic**.
 
-## Who this course is for:
-* Students wanting to extend the capabilities of mobile and web applications by using server-side technologies.
-* Software developers looking to expand their skill-set by learning to develop professional grade REST APIs.
-* Those seeking to learn Python while specifically catering to web services.
+The tutorial begins with a Python refresher that covers the essential and advanced functionalities, providing a solid foundation for starting the tutorial.
 
-## What you’ll learn
-* Connect web or mobile applications to databases and servers via REST APIs
-* Create secure and reliable REST APIs which include authentication, deployments, and database migrations
-* Understand the different layers of a web server and how web applications interact with each other
-* Handle seamless user authentication with advanced features like token refresh
-* Handle log-outs and prevent abuse in your REST APIs with JWT blacklisting
-* Develop professional-grade REST APIs with expert instruction
-* Optimize performance of your REST APIs using task queues and background workers
+# Prerequisite
+Before you begin this tutorial, you must meet the following minimum requirements:
+* Have fundamental Python concepts or any essential experience in any programming language.
+* Absolute beginners may take the beginner Python tutorial on this site, [Python Tutorial - with CheetSheets](https://ladivinefreelancewriters.wordpress.com/python-programming-tutorial/), then transition to this tutorial afterward.
+* This tutorial uses free software packages; therefore, purchasing subscriptions will not be required.
 
+# Who this tutorial is for:
+* Students aim to enhance mobile and web applications with server-side technologies.
+* It is for software developers seeking to expand their skill set by developing professional-grade REST APIs.
+* Those looking to acquire Python skills with a particular emphasis on web services will find this course beneficial.
 
-
+# What you'll learn
+* Connect databases and servers to web or mobile applications using REST APIs.
+* Build secure REST APIs, incorporating authentication, deployments, and database migrations.
+* Comprehend the various layers of a web server and the interaction between web applications.
+* Handle seamless user authentication with advanced features like token refresh.
+* Use JWT blocklisting to handle log-outs and prevent abuse of your REST APIs.
+* Maximize REST API performance by utilizing task queues and background workers.
