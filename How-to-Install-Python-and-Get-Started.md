@@ -1,12 +1,16 @@
 # Introduction
-Here, you will get started with the Python setup; the setup is suitable for any personal computer; we will begin this section by installing Python on Windows, Mac, and Linux PC; and we will conclude with an overview of Python from a computer science perspective, showcasing its wide range of capabilities. Here are the steps to install Python:
+Welcome!
+
+In this section, we will help you kick-start your Python journey by assisting you with the setup process. The setup is suitable for any personal computer.
+
+We will start by installing Python on Windows, Mac, and Linux PCs, and then we'll conclude with a Python overview from a computer science perspective, highlighting its versatile capabilities. Follow these steps to install Python:
 
 # The Steps to Install Python Program with Pip Package
-1. To download the latest version of Python, click on this link [Download Python](https://www.python.org/downloads/)
+1. To download the latest version of Python, click on this link: [Python downloads](https://www.python.org/downloads/)
 2. Select the file with the version related to your operating system, as shown in the screenshot.
 
 </p align="center">
-<img  src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Getting%20started%201.png" width="900"  height="424">
+<img  src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/041223-%20Python-Downloads.png">
 </p>
  
 
@@ -15,7 +19,7 @@ Here, you will get started with the Python setup; the setup is suitable for any 
 
 
 </p align="center">
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Python%20-%20Getting%20started%202.png" width="900"  height="424">
+<img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/041223-%20Python%20OS%20selection-Release.png">
 </p>
 
 
@@ -23,7 +27,7 @@ Here, you will get started with the Python setup; the setup is suitable for any 
 
 
 </p align="center">
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Python%20-%20Getting%20started%202-%20MacOs.png" width="900"  height="424" >
+<img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/041223-%20Python-%20Realease%20for%20Macos.png">
 </p>
 
 
@@ -34,7 +38,7 @@ Here, you will get started with the Python setup; the setup is suitable for any 
 
 
 </p align="center">
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Python%20-%20Getting%20started%204.png" width="900"  height="424" >
+<img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/041223-%20Python-Select%20Install%20now-%20Add%20Path.png" >
 </p>
 
 
@@ -42,7 +46,7 @@ Here, you will get started with the Python setup; the setup is suitable for any 
 
 
 </p align="center">
-<img  src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Python%20-%20Getting%20started%205.png" width="900"  height="424">
+<img  src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/041223-%20Python-Setup%20progress.png">
 </p>
 
 
@@ -51,7 +55,7 @@ Here, you will get started with the Python setup; the setup is suitable for any 
 
 
 </p align="center">
-<img  src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Python%20-%20Getting%20started%206.png" width="900"  height="424">
+<img  src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/041223-%20Python-%20Download%20was%20succesful.png">
 </p>
 
 7. You are now set to build and run a python program.
