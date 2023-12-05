@@ -66,6 +66,10 @@ We will start by installing Python on Windows, Mac, and Linux PCs, and then we'l
 ## Step1: Create an empty project folder
 1. Go to your file system on Windows Explorer or Mac Finder.
 2. From here, create an empty folder. You may name the folder - **First_Python_Program**.
+
+<img width="247" alt="File System for our Python Folder" src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/assets/105212105/d5ba6314-4824-4bd4-a299-1b34e35a1e26">
+
+
 3. In this folder, you will store your project files.
 
 ## Step2: Getting started with Visual Studio Code
