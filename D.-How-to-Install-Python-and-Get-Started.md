@@ -108,28 +108,31 @@ We will create a text file within the IDE and write our first line of code befor
 <img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/091223-%20Python-VSCODE-%20New%20Terminal-%20Myprogram.txt-1.png">
 </p>
 
+
 </p align="center">
 <img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/111223-%20Python-VSCODE-%20Command%20Terminal%20to%20Your%20Computer-1.1.png">
 </p>
 
-5. Enter the execution command
+5. Execute or run the following commands on the command-line interface:
+* For Windows users, run this command: '**`python My_program.txt`**.'
+* For Mac users, run this command: '**`python3 My_program.txt`**.'
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/091223-%20Python-VSCODE-write%20the%20Execution%20command-1.png">
 </p>
 
-6. Results: 
+## Results: 
+* Our program gave us an output of 7. See the following screenshot:
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/091223-%20Python-VSCODE-%20Execution%20command-Results-1.png">
 </p>
 
+* The key to the above steps aims to help you start with the Visual Studio Code (VS Code) IDE.
+* Also, it helps you to comprehend that a Python program is akin to a text file. You write and execute it using the Python command.
 
 
-
-
-
-
+***
 # The Steps to Create and Run A Python program, Pt2.
 Again, the key to the above steps in Pt1 aims to help you start with the **Visual Studio Code** (**VS Code**) IDE. You write and execute the code using the Python command.
 
