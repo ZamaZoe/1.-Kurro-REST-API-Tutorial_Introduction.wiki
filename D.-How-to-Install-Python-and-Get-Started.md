@@ -3,121 +3,113 @@ Welcome!
 
 In this section, we will help you kick-start your Python journey by assisting you with the setup process. The setup is suitable for any personal computer.
 
-We will start by installing Python on Windows, Mac, and Linux PCs, and then we'll conclude with a Python overview from a computer science perspective, highlighting its versatile capabilities. Follow these steps to install Python:
+We will start by installing Python on Windows and Mac PCs, and then we'll conclude with a Python overview from a computer science perspective, highlighting its versatile capabilities. Follow these steps to install Python:
 
 # The Steps to Install Python Program with Pip Package
-1. To download the latest version of Python, click on this link: [Python downloads](https://www.python.org/downloads/)
-2. Select the file with the version related to your operating system, as shown in the screenshot.
+1. First, to download the latest version of Python, click on this link: [Python downloads](https://www.python.org/downloads/).
+2. Select the file corresponding to your operating system version on the Python website (downloads section), as shown in the following screenshot.
 
 </p align="center">
 <img  src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/041223-%20Python-Downloads.png">
 </p>
  
-
-3. For this tutorial, please download Python 3.10.10 version, as shown in the screenshot:
-* ****For Windows Download****
-
+3. Select and download Python version 3.10.10
+* **For Windows Download:**
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/041223-%20Python%20OS%20selection-Release.png">
 </p>
 
-
-* **For macOS Download**
-
+* **For macOS Download:**
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/041223-%20Python-%20Realease%20for%20Macos.png">
 </p>
 
+***
 
-4. To install Python
-* Double-click the file you downloaded.
-* Then, in the installation window, tick the bottom box (****add python.exe to PATH****) as shown in the screenshot.
-* Select **Install Now** to Install Python.
-
+4. Next, to install Python, double-click the file you downloaded.
+5. Then, in the installation window, tick the bottom box, which reads '**add python.exe to PATH**', and select the **Install Now** tab.
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/041223-%20Python-Select%20Install%20now-%20Add%20Path.png" >
 </p>
 
-
 5. The installation status will appear in the following window; please wait for it to finish, as it may take a while.
-
 
 </p align="center">
 <img  src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/041223-%20Python-Setup%20progress.png">
 </p>
 
-
-
-6. When the installation is complete, another window will appear, saying the setup was successful. 
-
+6. Another window will appear when the installation is complete, stating that the setup was successful.
 
 </p align="center">
 <img  src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/041223-%20Python-%20Download%20was%20succesful.png">
 </p>
 
-7. You are now set to build and run a python program.
-
+7. You are now ready to create and run a Python program.
 
 ***
-## The Steps to Create and Run a Python Program, Pt.1
-## Step1: Create an empty project folder
-1. Go to your file system on Windows Explorer or Mac Finder.
-2. From here, create an empty folder. You may name the folder - **First_Python_Program**. In this folder, you will store your project files.
+# The Steps to Create and Run a Python Program, Pt. 1
+## Step 1: Follow these steps to create an empty folder for your project:
+1. Navigate to your file system in Windows Explorer or Mac Finder; create an empty folder from here. You may name this folder '**First_Python_Program**.' In this folder, you will store your project files.
 
 <img width="247" alt="File System for our Python Folder" src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/assets/105212105/d5ba6314-4824-4bd4-a299-1b34e35a1e26">
 
-## Step2: Getting started with Visual Studio Code
-1. Open the Visual Studio Code; from the File menu, select the tab named - **Open Folder**. See the following screenshot.
+
+## Step 2: Use the following steps to get started with the Visual Studio Code:
+1. Open Visual Studio Code: Select the '**Open Folder**' tab from the file menu; see the following screenshot:
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/051223%20Python-VSCode-%20open%20VSCode.1.png">
 </p>
 
-3. Browse to the empty folder created in step 1 (**First_Python_Program**). Select or double-click the folder; you could create a new folder in this tab if you did not follow step 1.
+2. Navigate to the empty folder created in step 1 (**First_Python_Program**) and select or double-click the folder; again, you could create a new folder in this tab if you did not follow step 1.
 
 <img width="247" alt="File System for our Python Folder" src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/assets/105212105/d5ba6314-4824-4bd4-a299-1b34e35a1e26">
 
-5. The folder will open as the root directory for this project. As shown in the screenshot, the project is the root directory.
+3. The folder will open as the root directory for this project; should you get a warning stating, '**Do you trust the authors?**' Please press yes to continue with the setup.
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/051223%20Python-VSCode-%20open%20folder%20first%20Python%20Program-1.png">
 </p>
 
-6. Should you get a warning stating - **Do you trust the authors**, please press yes to continue with the setup.
+4. Now, you are all set to write your first Python program.
 
-* Now, you are ready to write your first python program.
-
-
-
-## Step3: The Steps to Create a Text File
-Here, we will start by creating a text file within the IDE.
-1. Go to your folder. Select the first tab named - **New File,** as shown in the screenshot:Write the file’s name as shown in the following screenshot; you can name it **My_program.txt**.
+## Step 3: Use the following steps to create a text file:
+We will create a text file within the IDE and write our first line of code before writing our first Python program. Here are the steps to create a text file:
+1. Navigate to your folder. Select the first tab named 'New File; ' enter the file's name, and you can call this file 'My_program.txt; ' See the example in the screenshot below:
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/051223%20Python-VSCode-%20New%20file-1.png">
 </p>
 
+### Note:
+* Dot py (.py) is the actual extension for Python programs, but it's not a requirement for this specific program.
+* The basis for using dot-txt (.txt) files is to help you understand crucial Python concepts.
+* For your filename, you must insert underscores between spaces.
 
-2. You can write your first code here
-
+## Step 4: Use the following steps to write and execute your first Python program:
+1.Navigate to the file '**My_program.txt**' we created in step 3 to write a Python program within an IDE. Write your first line of code, as shown in the following screen; this program will output the sum of 3+4.
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/051223%20Python-VSCode-%20Write%20yout%20first%20My_program.txt-1.png">
 </p>
 
-3. Save the file
+2. To save the file, navigate to the menu bar, select the file tab, and click the '**Save**' option; alternatively, you may type '**`CTRL + S`**' from your keyboard.
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/091223-%20Python-VSCODE-Save%20File-1.png">
 </p>
 
-4. Select new terminal
+4. To execute this program to get results, Navigate to the menu bar and select the '**Terminal**' tab, then select '**New Terminal**', which will open the command-line interface that interacts with your computer. See the following screenshot:
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/091223-%20Python-VSCODE-%20New%20Terminal-%20Myprogram.txt-1.png">
+</p>
+
+</p align="center">
+<img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/111223-%20Python-VSCODE-%20Command%20Terminal%20to%20Your%20Computer-1.1.png">
 </p>
 
 5. Enter the execution command
@@ -132,17 +124,10 @@ Here, we will start by creating a text file within the IDE.
 <img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/091223-%20Python-VSCODE-%20Execution%20command-Results-1.png">
 </p>
 
-### Note:
-* Dot py (.py) is the actual extension for python programs, but it’s not a requirement for our program. 
-* The grounds for using dot txt (.txt) is to help you understand crucial concepts about Python.
-* For your filename, you must use underscores between spaces. 
 
 
 
-</p>
 
-
-***
 
 
 # The Steps to Create and Run A Python program, Pt2.
@@ -184,16 +169,14 @@ This tutorial will show you an excellent way to execute Python programs using th
 
 
 </p align="center">
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Python%20pt2%20-%20Getting%20started%204.1.png" width="900"  height="424">
+<img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/091223-%20Python-VSCODE-%20Rename%20the%20file.py-1.png">
 </p>
 
-# Results: 
-
-The “python Run Button” will be visible at the top right corner of the IDE; see the following screenshot: 
+4. The “python Run Button” will be visible at the top right corner of the IDE; see the following screenshot: 
 
 
 </p align="center">
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Python%20pt2%20-%20Getting%20started%205.1.png"  width="900"  height="424">
+<img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/091223-%20Python-VSCODE-%20Run%20Button%20Activated-1.png">
 </p>
 
 ### Note: 
@@ -208,7 +191,7 @@ The “python Run Button” will be visible at the top right corner of the IDE; 
 
 
 </p align="center">
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Python%20pt2%20-%20Getting%20started%206.1.png"  width="900"  height="424">
+<img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/091223-%20Python-VSCODE-Open%20Command%20Terminal-1.png">
 </p>
 
 
@@ -216,14 +199,14 @@ The “python Run Button” will be visible at the top right corner of the IDE; 
 
 
 </p align="center">
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Python%20pt2%20-%20Getting%20started%207.1.png" ###  width="900"  height="324">
+<img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/091223-%20Python-VSCODE-Select%20python%20interpreter-1.png">
 </p>
 
 
 4. Select Python 3.10, as shown in the following screenshot.  
 
 </p align="center">
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Python%20pt2%20-%20Getting%20started%208.1.png"  width="900"  height="224">
+<img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/091223-%20Python-VSCODE-Select%20python%20interpreter.1.1-1.png">
 </p>
 
 
@@ -232,7 +215,7 @@ The “python Run Button” will be visible at the top right corner of the IDE; 
 
 
 </p align="center">
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Python%20pt2%20-%20Getting%20started%2011.1.png"  width="900"  height="524">
+<img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/091223-%20Python-VSCODE-%20Python%20Version%20at%20the%20bottom-1.png">
 </p>
 
 
@@ -243,7 +226,7 @@ The “python Run Button” will be visible at the top right corner of the IDE; 
 
 
 </p align="center">
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Python%20pt2%20-%20Getting%20started%2010.1.png"  width="900"  height="524">
+<img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/091223-%20Python-VSCODE-%20Run%20Button%20Activated-Results-1.1.png">
 </p>
 
 
