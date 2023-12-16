@@ -59,7 +59,6 @@ We will start by installing Python on Windows and Mac PCs, and then we'll conclu
 <img width="247" alt="File System for our Python Folder" src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/assets/105212105/d5ba6314-4824-4bd4-a299-1b34e35a1e26">
 </p>
 
-
 ## Step 2: Use the following steps to get started with the Visual Studio Code:
 1. Open Visual Studio Code: Select the '**Open Folder**' tab from the file menu; see the following screenshot:
 
@@ -82,7 +81,7 @@ We will start by installing Python on Windows and Mac PCs, and then we'll conclu
 4. Now, you are all set to write your first Python program.
 
 ## Step 3: Use the following steps to create a text file:
-We will create a text file within the IDE and write our first line of code before writing our first Python program. Here are the steps to create a text file:
+We will create a text file within the **IDE** (**Integrated Development Environment**) and write our first line of code before writing our first Python program. Here are the steps to create a text file:
 1. Navigate to your folder. Select the first tab named '**New File**; ' enter the file's name, and you can call this file '**My_program.txt**; ' See the example in the screenshot below:
 
 </p align="center">
@@ -138,160 +137,101 @@ We will create a text file within the IDE and write our first line of code befor
 
 
 ***
-# The Steps to Create and Run A Python program, Pt2.
-Again, the key to the above steps in Pt1 aims to help you start with the **Visual Studio Code** (**VS Code**) IDE. You write and execute the code using the Python command.
+# The Steps to Create and Run A Python Program, Pt. 2
+Again, the key to the above steps in Pt. 1 aims to help you start with the **Visual Studio Code** (**VS Code**) IDE. You write and execute the code using the Python command.
 
-This tutorial will show you an excellent way to execute Python programs using the Run button. This IDE is missing a run button; hence, we must install the python extension. Below are the steps to create and run the python program more efficiently.
+This tutorial will show you an excellent way to execute Python programs using the Run button. This IDE is missing a run button; hence, we must install the Python extension. Below are the steps to create and run the Python program more efficiently.
 
-## Step1: Getting Started with installing Python Extensions
-1. Start by clicking on the left side of the primary sidebar. 
-2. Select the four-block icon. Here, you will search for the extension suitable for executing python commands. See the following screenshot:
-
+## Step 1: Use the following steps to install Python extensions:
+1. Navigate to the left side of the primary sidebar and select the four-block icon. Here, you will search for an extension suitable for executing Python commands.
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/091223-%20Python-VSCODE-%20Exenstions.png">
 </p>
 
-
-## Step2: To search for the Python extensions
-1. Navigate to the search window, and type Python. 
-2. Select the first extension, "**Python IntelliSense (Pylance), Linting**…."
+2. To search for the **Python extensions**, click the search window, type '**Python Intel**,' and select the first extension, '**Python IntelliSense (Pylance), Linting**.'
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/101223-Python-VSCODE-Python%20Exenstions%20-1.png">
 </p>
 
-
 3. Press "**Install**" if not already installed; see the following screenshot.
-
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/091223-%20Python-VSCODE-%20Exenstions-installation-1.png">
 </p>
 
 
-##  Step 3: To Activate the "**Run button**"
-1. To activate the "**Run button**," Return to the file explorer icon to access your file "**My_program.txt**." 
-2. Right-click on the file name and select the "**Rename**" option. 
-3. Rename your file to "****My_program.py****."
-
+## Step 2: Use the following steps to activate the '****Run button****:'
+1. To activate the '**Run button**,' you must return to the '**File Explorer**' tab, right-click on your file '**My_program.txt**,' and then select the '**Rename**' option.
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/091223-%20Python-VSCODE-%20Rename%20the%20file.py-1.png">
 </p>
 
-4. The “python Run Button” will be visible at the top right corner of the IDE; see the following screenshot: 
-
+2. Rename your file to '****My_program.py****.'
 
 </p align="center">
-<img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/091223-%20Python-VSCODE-%20Run%20Button%20Activated-1.png">
+<img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/161223-%20Python-VSCODE-%20Rename%20to%20My_Program.py-1.png">
 </p>
 
-### Note: 
-* The run button will only appear when there is a **dot py** extension. 
-* Python programs must have a **dot py** extension. 
-* Python continually searches for the dot py extension before executing the program. 
+3. The '**Python Run Button**' will appear at the top right corner of the IDE.
 
+</p align="center">
+<img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/161223-%20Python-VSCODE-%20activated%20Run%20Button-1.png">
+</p>
 
-## Step 4: To Select a Python Interpreter
-1. To select a ****Python Interpreter****: Go to your menu bar.
-2. Select the "**View**" and then "**Command Palette**" tabs, as shown in the screenshot.
+### Note:
+* The run button will only be visible if the file has a '**`.py`**' extension.
+* Therefore, all Python programs must have a '**dot-py**' extension. 
+* Hence, Python continually searches for the '**dot-py**' extension before executing the program.
 
+## Step 3: Use the following steps to select a Python interpreter:
+Before running the Python program, it is necessary to choose the interpreter. Follow the steps below to learn how to select a Python interpreter:
+1. To select a Python interpreter, go to your menu bar, select the '**View**' tab, and then the '**Command Palette**' option. You can also use the shortcut '**`CTRL + Shift + P`**' on your keyboard.
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/091223-%20Python-VSCODE-Open%20Command%20Terminal-1.png">
 </p>
 
-
-3. Select the “Python Interpreter” tab. 
-
+2. Select the tab named '**Python Interpreter**.'
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/091223-%20Python-VSCODE-Select%20python%20interpreter-1.png">
 </p>
 
-
-4. Select Python 3.10, as shown in the following screenshot.  
+3. Select Python version 3.10.
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/091223-%20Python-VSCODE-Select%20python%20interpreter.1.1-1.png">
 </p>
 
-
-5. The bottom right corner of the IDE displays the selected interpreter.
-* If you want to change it, click on the version shown to take you to point (4) of step 4.
-
+4. The chosen interpreter will appear in the bottom-right corner of the IDE. If you want to change this version, click on the version at the bottom, which will take you back to point 4 of step 4.
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/091223-%20Python-VSCODE-%20Python%20Version%20at%20the%20bottom-1.png">
 </p>
 
-
-## Results
-* Now, you are ready to run the python program. 
-* To execute this program, click on the "Run button."
-* It will display the output on the Python command line, as shown in the following screenshot.
-
+## Step 4: Use the following steps to run the Python program:
+1. To run the Python program, we will proceed with the code from Part 1, allowing us to compare outputs for Part 1 and Part 2. To execute this program, click the '**Run button**.'
 
 </p align="center">
-<img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/091223-%20Python-VSCODE-%20Run%20Button%20Activated-Results-1.1.png">
+<img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/161223-%20Python-VSCODE-%20Results%20Run%20Button-1.png">
 </p>
 
+2. Once more, our program generated an output of 7, mirroring Part 1.
 
-# Conclusion
-As you have seen, you can apply two different ways when running Python programs.
-* Either use the Python command we did with py -3 and then mention the file's name. Or you use the easier way by applying the Run button.
-* Name your files with dot py at the end to use the Run button.
-* IDE extensions will work better if you have your file names with dot py.  
+***
 
-### Should you wish to further your Python skills, follow this link: [The Python Tutorial](https://github.com/ZamaZoe/Python-Tutorial-Beginner-to-Advance)   
-
-
-##  Step4: Writing your first Python program
-1. To write a python program:
-* Click on the file - **My_program.py**.
-* Write your first line of code, as shown in the following screen; this program will output the sum of 3+4.
-
-
-</p align="center">
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Python%20pt2%20-%20Getting%20started%2013.1.png"  width="900"  height="324">
-</p>
+# Conclusion:
+As you have seen from the steps in Part 1 and Part 2, you can use two distinct methods when executing Python programs:
+1. When executing Python programs, you have multiple options. In step 1, we executed the Python command '**`py -3`**' with the file's name. This command invokes the Python interpreter and executes the specified file.
+2. Another convenient option is to use an integrated development environment (IDE) or code editor that offers a "Run button'' similar to how we executed our program in step 2.
+3. IDEs such as PyCharm, Visual Studio Code, or Spyder have this feature that lets you run Python programs with a simple click of the '**Run Button**,' eliminating the need for manual command entry. This approach is practical when working with larger projects that involve multiple files or when you prefer a graphical interface for running your code.
+4. Always remember to name your files with '**`dot py`**' at the end to use the Run button. IDE extensions will work better if you have your file names with '**`dot py`**.'
+5. To further your Python skills, follow this link: [The Python Tutorial](https://github.com/ZamaZoe/Python-Tutorial-Beginner-to-Advance).
+6. Before venturing into this tutorial, follow this link to understand '[What is a REST API?](https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/wiki/B.-What-is-a-REST--API)'
 
 
 
-2. To save the file, navigate to the menu bar: 
-* Select the file tab, and click the **Save** option.
-* You may also enter **CTRL+S** from your keyboard.
 
-
-</p align="center">
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/Python%20pt2%20-%20Getting%20started%2012.1.png" width="900"  height="424">
-
-
-3. To execute this program to get results:
- * Navigate to the menu bar and select the tab named **Terminal**.
- * Then, select **New Terminal**, which will open the command line that interacts with your computer. See the following screenshot:
-
-
-</p align="center">
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/New%20Terminal1.1.png" width="900"  height="424">
-</p>
-
-
-4. Execute or run the program on the command line: 
-* For Windows users, run this command: **python My_program.txt**.
-* For Mac users, run this command: **python3 My_program.txt**.
-
-
-</p align="center">
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/writing%20a%20program1.3.1.png" width="900"  height="424">
-</p>
-
-
-## Results: 
-* The key to the above steps aims to help you start with the **Visual Studio Code** (VS Code) IDE.
-* Also help you understand a Python program is more similar to a text file. You write and execute it using the Python command.
-* This screenshot shows the output of 7. 
-
-</p align="center">
-<img src="https://github.com/ZamaZoe/Kurro-REST-API-Tutorial_Introduction/blob/main/writing%20a%20program1.1.2.png" width="900"  height="424">
