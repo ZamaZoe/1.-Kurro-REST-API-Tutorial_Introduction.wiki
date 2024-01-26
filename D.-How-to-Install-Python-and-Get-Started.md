@@ -5,6 +5,9 @@ In this section, we will help you kick-start your Python journey by assisting yo
 
 We will start by installing Python on Windows and Mac PCs, and then we'll conclude with a Python overview from a computer science perspective, highlighting its versatile capabilities. Follow these steps to install Python:
 
+# Prerequisite:
+Visual Studio code
+
 # The Steps to Install Python Program with Pip Package
 1. First, to download Python, click on this link: [Python downloads](https://www.python.org/downloads/).
 2. Select the link corresponding to your operating system version on the Python website (downloads section), as shown in the following screenshot.
@@ -29,7 +32,12 @@ We will start by installing Python on Windows and Mac PCs, and then we'll conclu
 
 ***
 
-4. Next, to install Python, double-click the file you downloaded.
+4. Next, to install Python, double-click the file you downloaded. 
+
+</p align="center">
+<img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/260124-%20Python-VSCODE-%20File%20Downloaded-1.png">
+</p>
+
 5. Then, in the installation window, tick the bottom box, which reads '**add python.exe to PATH**', and select the **Install Now** tab.
 
 </p align="center">
@@ -59,8 +67,9 @@ We will start by installing Python on Windows and Mac PCs, and then we'll conclu
 <img width="247" alt="File System for our Python Folder" src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/assets/105212105/d5ba6314-4824-4bd4-a299-1b34e35a1e26">
 </p>
 
-## Step 2: Use the following steps to get started with the Visual Studio Code:
-1. Open Visual Studio Code: Select the '**Open Folder**' tab from the file menu; see the following screenshot:
+## Step 2: Follow these steps to launch Visual Studio Code and get started:
+1. To launch the Visual Studio Visual IDE, locate the VS Code icon on your desktop and double-click on it.
+2. Select the '**Open Folder**' tab from the file menu; refer to the screenshot below for guidance.
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/051223%20Python-VSCode-%20open%20VSCode.1.png">
@@ -72,7 +81,7 @@ We will start by installing Python on Windows and Mac PCs, and then we'll conclu
 <img width="247" alt="File System for our Python Folder" src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/assets/105212105/d5ba6314-4824-4bd4-a299-1b34e35a1e26">
 </p>
 
-3. The folder will open as the root directory for this project; should you get a warning stating, '**Do you trust the authors?**' Please press yes to continue with the setup.
+3. The folder will open as the root directory for this project; should you get a warning stating, '**Do you trust the authors?**'  Please press '**Yes**' to continue using that folder.
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/051223%20Python-VSCode-%20open%20folder%20first%20Python%20Program-1.png">
@@ -81,12 +90,15 @@ We will start by installing Python on Windows and Mac PCs, and then we'll conclu
 4. Now, you are all set to write your first Python program.
 
 ## Step 3: Use the following steps to create a text file:
-We will create a text file within the **IDE** (**Integrated Development Environment**) and write our first line of code before writing our first Python program. Here are the steps to create a text file:
-1. Navigate to your folder. Select the first tab named '**New File**; ' enter the file's name, and you can call this file '**My_program.txt**; ' See the example in the screenshot below:
+We will create a text file within the IDE(Integrated Development Environment) and write our first line of code before writing our first Python program. Here are the steps to create a text file:
+
+1. Navigate to your folder. Select the first tab named '**New File**;' enter the file's name, and you can call this file '**My_program.txt**;' follow the example shown in the screenshots below:
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/051223%20Python-VSCode-%20New%20file-1.png">
 </p>
+
+<img alt="My_program txt160124-1" src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/assets/105212105/eabcb828-a539-498a-aa85-fd7cedccbd5a">
 
 ### Note:
 * Dot py (**.py**) is the actual extension for Python programs, but it's not a requirement for this specific program.
@@ -94,6 +106,7 @@ We will create a text file within the **IDE** (**Integrated Development Environm
 * For your filename, you must insert underscores between spaces.
 
 ## Step 4: Use the following steps to write and execute your first Python program:
+
 1. Navigate to the file '**My_program.txt**' we created in step 3 to write a Python program within an IDE. Write your first line of code, as shown in the following screen; this program will output the sum of '**`3+4`**.'
 
 </p align="center">
@@ -106,12 +119,12 @@ We will create a text file within the **IDE** (**Integrated Development Environm
 <img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/091223-%20Python-VSCODE-Save%20File-1.png">
 </p>
 
-3. To execute this program to get results, Navigate to the menu bar and select the '**Terminal**' tab, then select '**New Terminal**' option, which will open the command-line interface that interacts with your computer. See the following screenshot:
+3. To execute this program to get results, navigate to the menu bar and select the '**Terminal**' tab, then select the option '**New Terminal**' to open the command-line interface that interacts with your computer. See the following screenshots:
+
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/091223-%20Python-VSCODE-%20New%20Terminal-%20Myprogram.txt-1.png">
 </p>
-
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/111223-%20Python-VSCODE-%20Command%20Terminal%20to%20Your%20Computer-1.1.png">
@@ -138,11 +151,12 @@ We will create a text file within the **IDE** (**Integrated Development Environm
 
 ***
 # The Steps to Create and Run A Python Program, Pt. 2
-Again, the key to the above steps in Pt. 1 aims to help you start with the **Visual Studio Code** (**VS Code**) IDE. You write and execute the code using the Python command.
+Again, the key to the above steps in Pt. 1 aims to help you start with the Visual Studio Code(VS Code) IDE. You write and execute the code using the Python command.
 
 This tutorial will show you an excellent way to execute Python programs using the Run button. This IDE is missing a run button; hence, we must install the Python extension. Below are the steps to create and run the Python program more efficiently.
 
 ## Step 1: Use the following steps to install Python extensions:
+
 1. Navigate to the left side of the primary sidebar and select the four-block icon. Here, you will search for an extension suitable for executing Python commands.
 
 </p align="center">
