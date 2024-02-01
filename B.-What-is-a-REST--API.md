@@ -1,4 +1,6 @@
 # Introduction
+Welcome!
+
 Before venturing into this tutorial, let us expand on understanding an [API](https://github.com/ZamaZoe/2.-Kurro-REST-API-Tutorial_Basic-REST-API/wiki/(A).-REST-API-Tutorial-Overview#what-is-an-api), [REST](https://github.com/ZamaZoe/2.-Kurro-REST-API-Tutorial_Basic-REST-API/wiki/(A).-REST-API-Tutorial-Overview#what-is-rest), [REST API](https://github.com/ZamaZoe/2.-Kurro-REST-API-Tutorial_Basic-REST-API/wiki/(A).-REST-API-Tutorial-Overview#what-is-a-rest-api), and [REST API with Flask](https://github.com/ZamaZoe/2.-Kurro-REST-API-Tutorial_Basic-REST-API/wiki/(A).-REST-API-Tutorial-Overview#what-is-a-flask-rest-api).
 
 
