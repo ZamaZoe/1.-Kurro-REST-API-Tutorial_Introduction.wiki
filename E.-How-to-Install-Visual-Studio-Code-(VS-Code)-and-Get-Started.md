@@ -73,7 +73,7 @@ We will write, run, and execute a simple Python program to get started with the 
 
 ### Step 3: Use the following steps to create a text file:
 We will create a text file within the IDE and write our first line of code in a Python program. Here are the steps to create a text file:
-1. Navigate to your folder. Select the first tab named '**New File**;' enter the file's name, and you can call this file '**My_program.txt**;' Follow the example shown in the screenshots below:
+1. Navigate to your folder. Select the first tab named '**New File**;' enter the file's name, and you can call this file '**My_program.txt**;' follow the example shown in the screenshots below:
 
 </p align="center">
 <img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/051223%20Python-VSCode-%20New%20file-1.png">
@@ -127,6 +127,8 @@ We will create a text file within the IDE and write our first line of code in a 
 # Conclusion
 * The key to the above steps aims to help you start with the Visual Studio Code (VS Code) IDE.
 * Also, it helps you to comprehend that a Python program is akin to a text file. You write and execute it using the Python command.
+* Now that we have installed Python and Visual Studio, let's create a virtual environment that we will use to build our REST API project. Follow this link to learn and create a virtual environment for your tutorial project: [How to Create a Virtual Environment for Your REST API Tutorial Project](https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/wiki/F.-How-to-Create-a-Virtual-Environment-for-Your-REST-API-Tutorial-Project)
+
 
 
 
