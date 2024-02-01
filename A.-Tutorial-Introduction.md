@@ -1,4 +1,6 @@
 # Introduction
+Welcome!
+
 Join us as we learn how to build the **Kurro Stores REST API** with **Flask** and **Python**.
 
 This tutorial caters to intermediate software developers and will guide them in building professional REST APIs. We will use **Flask**, **Docker**, and Flask's widely used extensions, like **Flask-Smorest**, **Flask-JWT-Extended**, and **Flask-SQLAlchemy**, to create complete and reliable REST APIs ready for deployment.
