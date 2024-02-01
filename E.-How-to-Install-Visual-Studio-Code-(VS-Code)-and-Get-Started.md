@@ -1,4 +1,5 @@
 # Introduction
+Welcome!
 
 In this section, we will guide you on installing and setting up an [Integrated Development Environment](https://en.wikipedia.org/wiki/Integrated_development_environment) (IDE); we will set up [Visual Studio Code](https://code.visualstudio.com/docs) (VS Code), an IDE that can also function as a text editor. We opted for this IDE for this tutorial as it offers extra features that simplify programming, although you're welcome to use any IDE you feel at ease with.
 
