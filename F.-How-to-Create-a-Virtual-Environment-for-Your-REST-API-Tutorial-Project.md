@@ -17,13 +17,9 @@ You must activate a virtual environment to make your PowerShell or command promp
 # The Steps to Create and Activate a Virtual Environment
 1. Enter the following command
 
+</p align="center">
+<img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/050224-%20Python%20Environment-%20Enter%20the%20command-1.png">
+</p>
 
-
-
-
-
-
-
-.
 
 
