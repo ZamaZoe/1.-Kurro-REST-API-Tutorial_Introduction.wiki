@@ -16,10 +16,57 @@ You must activate a virtual environment to make your PowerShell or command promp
 
 # The Steps to Create and Activate a Virtual Environment
 1. Enter the following command
+* For Windows -
+* macOS -
 
 </p align="center">
-<img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/050224-%20Python%20Environment-%20Enter%20the%20command-1.png">
+<img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/060224-%20Python%20Environment-%20Enter%20the%20command-1.png">
 </p>
+
+2. Do you trust authors - Yes
+</p align ="center">
+<img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/050224-%20Python%20Environment-%20command%20and%20do%20you%20trust%20this%20environment-1.2.1.png"">
+</p>
+
+3. Venv Created
+</p align="center">
+<img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/050224-%20Python%20Environment-%20venv%20created-1.png">
+</p>
+
+4. Enter this command to activate the virtual environment
+* For Windows-
+* For macOS-
+
+</p align="center">
+<img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/050224-%20Python%20Environment-%20venv%20activation-1.png">
+</p>
+
+5. Activated virtual environment
+
+</p align="center">
+<img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/050224-%20Python%20Environment-%20venv%20activated%20with%20the%20directory-1.png">
+</p>
+
+6. Example-installing dependencies such as flask
+</p align ="center">
+<img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/050224-%20Python%20Environment-%20example%20of%20a%20pip%20package-1.png">
+</p>
+
+</p align="center">
+<img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/050224-%20Python%20Environment-%20example%20of%20a%20pip%20package.1-flask-1.png">
+</P>
+
+7. enter this command to deactivate the virtual environment
+
+</p align="center">
+<img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/050224-%20Python%20Environment-%20venv%20deactivate-1.png">
+</p>
+
+</p align="center">
+<img src="https://github.com/ZamaZoe/1.-Kurro-REST-API-Tutorial_Introduction/blob/main/050224-%20Python%20Environment-%20venv%20deactivate.1-1.png">
+</p>
+
+
 
 
 
