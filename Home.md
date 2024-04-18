@@ -12,9 +12,10 @@ Here is the correct sequence of this tutorial
 
 <div align="left">
            <a href="https://www.youtube.com/watch?v=ibVDol1CPxM">
-                   <img src="https://image.youtube.com/vi/ibVDol1CPxM/o.jpg"style="width:100%;">
+           <img src="https://image.youtube.com/vi/ibVDol1CPxM/0.png" style="width:100%;">
            </a>
 </div>
+
 
 
           
